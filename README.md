@@ -73,7 +73,7 @@ Protocol everywhere, as in the paper: **5 runs per dataset, 1,500 epochs, batch 
 
 
 ## Results: ours against the paper
-"FILL THIS AS PER THE RESULTS"
+
 ### Table 1. UCR, the first four datasets (accuracy as a fraction; ours = mean ± std of 5 runs, LITETime = 5-model ensemble)
 
 | Dataset | Test size | LITE ours | LITE authors | LITETime ours | LITETime authors |
